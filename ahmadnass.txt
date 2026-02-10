@@ -1,0 +1,4 @@
+nama : ahmad nasukhi
+prodi: pendidikan informatika
+semester : 6
+
